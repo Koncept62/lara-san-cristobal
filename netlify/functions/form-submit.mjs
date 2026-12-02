@@ -107,6 +107,8 @@ export default async (req) => {
     if (/^(For sale|En venta)$/i.test(val))        tags = ['seller'];
     else if (/^(For rent|En alquiler)$/i.test(val)) tags = ['landlord'];
     else                                             tags = ['seller']; // "Not sure yet" / "Aún no lo sé"
+  } else if (formType === 'newsletter') {
+    tags = ['subscriber'];
   } else if (formType === 'property-enquiry') {
     tags = enquiryType === 'rent' ? ['renter'] : ['buyer'];
   } else if (formType === 'contact-menu') {

@@ -32,10 +32,13 @@ const es = lang === 'es';
     {newsletter ? (
       <div style="display: flex; flex-direction: column; gap: 14px;">
         <span style="font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(242, 237, 230, 0.5);">{es ? 'Casas nuevas, una vez al mes' : 'New houses, once a month'}</span>
-        <form id="footer-subscribe-form" style="display: flex; align-items: center; gap: 12px; border-bottom: 1px solid rgba(242, 237, 230, 0.28); padding-bottom: 9px;">
-          <input type="email" placeholder={es ? 'Tu correo' : 'Your email'} style="flex: 1; min-width: 0; background: transparent; border: 0; font-family: 'Work Sans', sans-serif; font-size: 16px; font-weight: 300; color: #F2EDE6; outline: none;" />
+        <form id="footer-subscribe-form" style="display: flex; flex-direction: column; gap: 14px; width: min(420px, 100%);">
+        <div style="display: flex; align-items: center; gap: 12px; border-bottom: 1px solid rgba(242, 237, 230, 0.28); padding-bottom: 9px;">
+          <input type="email" name="email" required placeholder={es ? 'Tu correo' : 'Your email'} aria-label={es ? 'Tu correo' : 'Your email'} style="flex: 1; min-width: 0; background: transparent; border: 0; font-family: 'Work Sans', sans-serif; font-size: 16px; font-weight: 300; color: #F2EDE6; outline: none;" />
           <button type="submit" id="footer-subscribe-btn" style="background: none; border: 0; padding: 0; font-family: 'Work Sans', sans-serif; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: #c15857; cursor: pointer;">{es ? 'Suscribirme' : 'Join'}</button>
-        </form>
+        </div>
+        <label style="display: flex; align-items: flex-start; gap: 10px; font-size: 13px; font-weight: 300; line-height: 1.6; text-align: left; color: #F2EDE6; cursor: pointer;"><input type="checkbox" name="marketing" value="yes" required style="margin-top: 4px; accent-color: #F2EDE6; flex: none;" /><span>{es ? 'Acepto recibir un correo mensual con casas nuevas y notas. Puedes darte de baja en cualquier momento.' : 'I agree to receive a monthly email with new houses and notes. You can unsubscribe at any time.'}</span></label>
+      </form>
         <a href="https://instagram.com/lara.sancristobal" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 300;">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
             <rect x="2" y="2" width="20" height="20" rx="5" />
@@ -73,10 +76,25 @@ const es = lang === 'es';
 
 {newsletter && (
   <script>
-    document.getElementById('footer-subscribe-form')?.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const btn = document.getElementById('footer-subscribe-btn');
-      if (btn) btn.textContent = btn.textContent === 'Suscribirme' ? 'Listo' : 'Added';
-    });
+    (() => {
+      const form = document.getElementById('footer-subscribe-form');
+      form?.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const btn = document.getElementById('footer-subscribe-btn');
+        const fd = new FormData(form);
+        if (btn) btn.disabled = true;
+        try {
+          const res = await fetch('/.netlify/functions/form-submit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ formType: 'newsletter', email: fd.get('email') || '', marketingConsent: fd.get('marketing') === 'yes' }),
+          });
+          if (!res.ok) throw new Error('bad response');
+          if (btn) btn.textContent = (document.documentElement.lang === 'es' ? 'Listo' : 'Added');
+        } catch {
+          if (btn) { btn.disabled = false; btn.textContent = (document.documentElement.lang === 'es' ? 'Error, inténtalo de nuevo' : 'Error, please try again'); }
+        }
+      });
+    })();
   </script>
 )}
