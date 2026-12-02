@@ -64,7 +64,10 @@ const es = lang === 'es';
   </div>
   <div style="max-width: 1400px; margin: 0 auto; padding-top: 26px; border-top: 1px solid rgba(242, 237, 230, 0.14); display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 11px; letter-spacing: 0.1em; color: rgba(242, 237, 230, 0.45);">
     <span>© 2026 Lara San Cristóbal</span>
-    <a href={es ? '/privacy-policy-es' : '/privacy-policy'}>{es ? 'Aviso de Privacidad' : 'Privacy Policy'}</a>
+    <span style="display: flex; flex-wrap: wrap; gap: 8px 24px;">
+      <a href={es ? '/privacy-policy-es' : '/privacy-policy'}>{es ? 'Aviso de Privacidad' : 'Privacy Policy'}</a>
+      <a href="#cookie-settings" data-cookie-settings>{es ? 'Ajustes de cookies' : 'Cookie settings'}</a>
+    </span>
   </div>
 </footer>
 

@@ -89,7 +89,7 @@ export default async (req) => {
     });
   }
 
-  const { formType, name, email, message, sellOrRent, enquiryType } = data;
+  const { formType, name, email, message, sellOrRent, enquiryType, marketingConsent } = data;
 
   // Basic email guard
   if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
@@ -123,6 +123,15 @@ export default async (req) => {
   } else {
     // General contact form — infer from the free-text "what are you looking for?" field
     tags = inferContactTags(message);
+  }
+
+  // Mailchimp is a marketing list: only add the person if they ticked the consent box.
+  // The enquiry itself still reaches Lara through Netlify Forms.
+  if (marketingConsent !== true) {
+    return new Response(
+      JSON.stringify({ ok: true, tags, mailchimp: 'skipped (no marketing consent)' }),
+      { status: 200, headers: { 'Content-Type': 'application/json' } },
+    );
   }
 
   // Call Mailchimp — a failure here must never block the user's form submission

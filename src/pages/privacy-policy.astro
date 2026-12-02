@@ -25,7 +25,7 @@ const pageStyles = `
       </div>
       <div style="display: flex; flex-direction: column; gap: 7px; padding-bottom: 8px;">
         <span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(251, 248, 243, 0.5);">Last updated</span>
-        <span style="font-size: 15px; font-weight: 300; color: rgba(251, 248, 243, 0.86);">[DATE]</span>
+        <span style="font-size: 15px; font-weight: 300; color: rgba(251, 248, 243, 0.86);">2 December 2026</span>
       </div>
     </div>
   </section>
@@ -55,7 +55,7 @@ const pageStyles = `
 
         <div id="who-we-are" style="display: flex; flex-direction: column; gap: 16px;">
           <h2 style="margin: 0; font-family: 'Work Sans', sans-serif; font-weight: 300; font-size: clamp(23px, 2.3vw, 32px); line-height: 1.2; letter-spacing: -0.01em;">Who we are</h2>
-          <p style="margin: 0; font-size: 15px; font-weight: 300; line-height: 1.9; color: #6E655C;">LARA San Cristóbal is the data controller for personal data collected through this website. Registered address: [CLIENT ADDRESS]. Company / tax ID (RFC): [RFC NUMBER]. Contact: <a href="mailto:info@larasancristobal.com" style="color: #c15857;">info@larasancristobal.com</a>.</p>
+          <p style="margin: 0; font-size: 15px; font-weight: 300; line-height: 1.9; color: #6E655C;">LARA San Cristóbal is the data controller for personal data collected through this website. Address: Los Alcanfores, San Cristóbal de las Casas, Chiapas, Mexico. Contact: <a href="mailto:info@larasancristobal.com" style="color: #c15857;">info@larasancristobal.com</a>.</p>
         </div>
 
         <div id="what-we-collect" style="display: flex; flex-direction: column; gap: 16px;">
@@ -95,7 +95,9 @@ const pageStyles = `
             <p style="margin: 0; background: #F2EDE6; padding: 15px 0; font-size: 15px; font-weight: 300; line-height: 1.8; color: #2B2622;"><strong style="font-weight: 400; color: #2B2622;">GitHub</strong> — content management for editable sections of this site.</p>
             <p style="margin: 0; background: #F2EDE6; padding: 15px 0; font-size: 15px; font-weight: 300; line-height: 1.8; color: #2B2622;"><strong style="font-weight: 400; color: #2B2622;">Microsoft Clarity</strong> — session analytics: records how visitors navigate and interact with pages (clicks, scrolling, page views) to help us improve the site. Loaded only after you give analytics consent.</p>
             <p style="margin: 0; background: #F2EDE6; padding: 15px 0; font-size: 15px; font-weight: 300; line-height: 1.8; color: #2B2622;"><strong style="font-weight: 400; color: #2B2622;">Taggbox</strong> — embeds our Instagram feed on the homepage. Loaded only after you give analytics consent.</p>
-            <p style="margin: 0; background: #F2EDE6; padding: 15px 0; font-size: 15px; font-weight: 300; line-height: 1.8; color: #2B2622;"><strong style="font-weight: 400; color: #2B2622;">[Cookie consent tool — TBC, likely CookieYes]</strong> — cookie consent management.</p>
+            <p style="margin: 0; background: #F2EDE6; padding: 15px 0; font-size: 15px; font-weight: 300; line-height: 1.8; color: #2B2622;"><strong style="font-weight: 400; color: #2B2622;">Mailchimp</strong> — stores your name and email address, with a tag showing the type of enquiry, only if you tick the box to receive listing updates on an enquiry form.</p>
+            <p style="margin: 0; background: #F2EDE6; padding: 15px 0; font-size: 15px; font-weight: 300; line-height: 1.8; color: #2B2622;"><strong style="font-weight: 400; color: #2B2622;">Cloudinary</strong> — delivers the images on this site. Your IP address is processed when images load.</p>
+            <p style="margin: 0; background: #F2EDE6; padding: 15px 0; font-size: 15px; font-weight: 300; line-height: 1.8; color: #2B2622;"><strong style="font-weight: 400; color: #2B2622;">Google Fonts</strong> — delivers the site's typeface from Google's servers, so your IP address is shared with Google when a page loads.</p>
           </div>
         </div>
 
@@ -106,7 +108,7 @@ const pageStyles = `
 
         <div id="retention" style="display: flex; flex-direction: column; gap: 16px;">
           <h2 style="margin: 0; font-family: 'Work Sans', sans-serif; font-weight: 300; font-size: clamp(23px, 2.3vw, 32px); line-height: 1.2; letter-spacing: -0.01em;">Data retention</h2>
-          <p style="margin: 0; font-size: 15px; font-weight: 300; line-height: 1.9; color: #6E655C;">We retain contact form and booking data for [RETENTION PERIOD, e.g. 24 months] from your last interaction with us, unless a longer period is required by law. Analytics data is retained according to the relevant provider's default settings.</p>
+          <p style="margin: 0; font-size: 15px; font-weight: 300; line-height: 1.9; color: #6E655C;">We retain contact form and booking data for 24 months from your last interaction with us, unless a longer period is required by law. Analytics data is retained according to the relevant provider's default settings.</p>
         </div>
 
         <div id="your-rights" style="display: flex; flex-direction: column; gap: 16px;">
@@ -137,7 +139,15 @@ const pageStyles = `
 
         <div id="cookies" style="display: flex; flex-direction: column; gap: 16px;">
           <h2 style="margin: 0; font-family: 'Work Sans', sans-serif; font-weight: 300; font-size: clamp(23px, 2.3vw, 32px); line-height: 1.2; letter-spacing: -0.01em;">Cookies</h2>
-          <p style="margin: 0; font-size: 15px; font-weight: 300; line-height: 1.9; color: #6E655C;">This site uses cookies to remember your preferences and understand site usage. You can manage your cookie choices at any time via the cookie settings link in the site footer. For full details of the cookies in use, see our [Cookie Policy] at [COOKIE POLICY URL].</p>
+          <p style="margin: 0; font-size: 15px; font-weight: 300; line-height: 1.9; color: #6E655C;">This site sets no analytics cookies unless you accept them. When you first visit, a banner asks whether you accept. Accept and Decline are equally easy to choose, and Microsoft Clarity and the Instagram feed (Taggbox) are not loaded before you decide. You can change or withdraw your choice at any time using the "Cookie settings" link in the site footer. Declining or withdrawing stops Clarity and deletes its cookies.</p>
+          <p style="margin: 0; padding-top: 10px; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #6E655C;">Cookies in use</p>
+          <div style="display: flex; flex-direction: column; gap: 1px; background: rgba(43, 38, 34, 0.14); margin-top: 4px;">
+            <p style="margin: 0; background: #F2EDE6; padding: 15px 0; font-size: 15px; font-weight: 300; line-height: 1.8; color: #2B2622;"><strong style="font-weight: 400; color: #2B2622;">lsc-consent</strong> — remembers your cookie choice. Strictly necessary. 12 months.</p>
+            <p style="margin: 0; background: #F2EDE6; padding: 15px 0; font-size: 15px; font-weight: 300; line-height: 1.8; color: #2B2622;"><strong style="font-weight: 400; color: #2B2622;">_clck, CLID, MUID (Microsoft Clarity)</strong> — identify a returning visitor. Analytics, only after consent. Up to 1 year.</p>
+            <p style="margin: 0; background: #F2EDE6; padding: 15px 0; font-size: 15px; font-weight: 300; line-height: 1.8; color: #2B2622;"><strong style="font-weight: 400; color: #2B2622;">_clsk (Microsoft Clarity)</strong> — connects page views within a single visit. Analytics, only after consent. 1 day.</p>
+            <p style="margin: 0; background: #F2EDE6; padding: 15px 0; font-size: 15px; font-weight: 300; line-height: 1.8; color: #2B2622;"><strong style="font-weight: 400; color: #2B2622;">Taggbox (Instagram feed)</strong> — when you accept, Taggbox and Instagram load the feed and may set their own cookies. See their privacy policies for details.</p>
+          </div>
+          <p style="margin: 0; font-size: 15px; font-weight: 300; line-height: 1.9; color: #6E655C;">Legal basis: your consent (GDPR Article 6(1)(a)). Microsoft acts as our processor for Clarity, and data may be transferred to the United States as described under International data transfers.</p>
         </div>
 
         <div id="security" style="display: flex; flex-direction: column; gap: 16px;">
