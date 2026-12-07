@@ -1,6 +1,7 @@
 ---
 propertyName: "BEAUTIFUL RUSTIC FAMILY HOME IN CORRAL DE PIEDRA "
-location: A QUIET COUNTRY LANE IN THE BEAUTIFUL GATED COMMUNITY OF CORRAL DE PIEDRA
+location: Located on a quiet country lane in the sought after gated community of
+  Corral de Piedra...
 inBrief: >
   A beautiful rustic farmhouse style property in the highly sought after
   neighborhood of Corral de Piedra. This property offers wonderful space,
