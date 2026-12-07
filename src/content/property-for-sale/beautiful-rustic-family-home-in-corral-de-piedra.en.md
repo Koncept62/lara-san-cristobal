@@ -1,5 +1,5 @@
 ---
-propertyName: "BEAUTIFUL RUSTIC FAMILY HOME IN CORRAL DE PIEDRA "
+propertyName: "Beautiful Rustic Family Home in Corral de Piedra "
 location: Located on a quiet country lane in the sought after gated community of
   Corral de Piedra...
 inBrief: >

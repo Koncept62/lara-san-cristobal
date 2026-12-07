@@ -1,5 +1,5 @@
 ---
-propertyName: HERMOSA CASA FAMILIAR RÚSTICA EN CORRAL DE PIEDRA
+propertyName: Hermosa Casa Familiar Rústica en Corral de Piedra
 location: Situado en un tranquilo camino rural en la codiciada comunidad privada
   de Corral de Piedra...
 inBrief: Una preciosa propiedad rústica de estilo granja en el muy codiciado
