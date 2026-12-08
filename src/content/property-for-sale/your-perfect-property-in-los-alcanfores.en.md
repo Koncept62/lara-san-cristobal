@@ -58,5 +58,5 @@ gallery:
   - https://res.cloudinary.com/x8jfmflw/image/upload/v1796767252/0ca4bb17-2687-442a-b368-deca4df88c0d.jpg
   - https://res.cloudinary.com/x8jfmflw/image/upload/v1796767253/IMG-20261204-WA0014.jpg
 floorPlan: ""
-featuredHomepage: false
+featuredHomepage: true
 ---
