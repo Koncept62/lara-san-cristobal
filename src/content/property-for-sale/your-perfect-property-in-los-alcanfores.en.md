@@ -4,8 +4,8 @@ location: "Situated on a beautiful woodland lane on the edge of the stunning
   Huitepec Nature Reserve... "
 inBrief: An immaculately presented property in a a postcard perfect location,
   featuring a large open plan living area with a fireplace and cosy lounge,
-  superb modern kitchen, two generous bedrooms and more... not to mention a
-  stream running along the bottom of the garden!
+  superb modern kitchen, dining area and home office plus two generous bedrooms
+  and more... not to mention a stream running along the bottom of the garden!
 propertySize: 160m2
 plotSize: 300m2
 bedrooms: 2
@@ -16,7 +16,7 @@ description: >-
   most sought after locations for residential property in San Cristobal.
 
 
-  The property itself is comprised of a very large open plan living area, zoned to feature a cosy lounge with fireplace, a superb fully equipped kitchen, a dining area with glass patio doors leading out to the terrace and garden, and a small home office area. 
+  The property itself is comprised of a very large open plan living area, zoned to feature a cosy lounge with fireplace, a superb fully equipped kitchen, a dining area with patio doors leading out to the terrace and garden, and a small home office area. 
 
 
   Upstairs there are two generous bedrooms and a modern bathroom. 
@@ -34,9 +34,7 @@ description: >-
   The lucky new owner won't have to spend a single peso on this property as it its perfectly present and ready to move into!
 
 
-
-
-  At such a great price this won't be available for long so VIEWING IS HIGHLY ADVISED IF YOU THINK YOU MIGHT BE INTERESTED!!!!
+  AT SUCH A GREAT PRICE THIS PROPERTY WON´T BE AROUND FOR LONMG - SO VIEWING IS HIGHLY ADVISED IF YOU THINK YOU MIGHT BE INTERESTED!!!!
 priceMxn: 4,200,000
 priceUsd: 170,000
 referenceCode: H1017
