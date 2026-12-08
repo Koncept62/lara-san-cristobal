@@ -39,7 +39,7 @@ priceMxn: 4,200,000
 priceUsd: 170,000
 referenceCode: H1017
 status: Available
-mainImage: https://res.cloudinary.com/x8jfmflw/image/upload/v1796767253/IMG-20261204-WA0009.jpg
+mainImage: https://res.cloudinary.com/x8jfmflw/image/upload/v1796768214/IMG-20261204-WA0009_copy.jpg
 gallery:
   - https://res.cloudinary.com/x8jfmflw/image/upload/v1796767248/fb1d5e96-a404-4eb2-ac98-01fed34ef1bb.jpg
   - https://res.cloudinary.com/x8jfmflw/image/upload/v1796767248/39e9f3b9-e508-48e3-bb05-914913d3347a.jpg
