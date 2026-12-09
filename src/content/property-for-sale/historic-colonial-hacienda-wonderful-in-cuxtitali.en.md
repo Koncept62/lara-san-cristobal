@@ -16,7 +16,7 @@ description: >-
   a piece of history!
 
 
-  This superb historic gem is located in the heart of the Cuxtitali Barrio and is a short walk from the very center of San Cristóbal. The house has been beautifully restored, not to mention, the current owners have decorated meticulously, with nods to local heritage throughout. The overall effect is highly stylish with a genuine authenticity. 
+  This superb and historic gem is located in the heart of the Cuxtitali Barrio and is a short walk from the very centre of San Cristóbal. The house has been beautifully restored, not to mention, the current owners have decorated meticulously, with nods to local heritage throughout. The overall effect is highly stylish with a genuine authenticity. 
 
 
   The property is entered through classically heavy, old wooden doors leading to a beautiful cobbled courtyard with manicured gardens, a small pond and an original well. Each of the various rooms and suites has doors to this central courtyard. 
@@ -25,13 +25,13 @@ description: >-
   The three bedrooms are all very generously sized, as are the bathrooms. There are a couple of offices/studies that could be converted into bedrooms easily as well. 
 
 
-  The kitchen is fabulous, with the walls and worktops adorned with incredible, traditional tiles, and it has all of the facilities that you could ever want or need, including a Mexican tortilla hotplate. The adjoining dinning room is also very well presented, in fact the whole house has a lovely heritage feel, and the kitchen and dining room really emphasize this. 
+  The kitchen is fabulous, with the walls and worktops adorned with traditional tiles, and it has all of the facilities that you could ever want or need, including a Mexican tortilla hotplate. The adjoining dinning room is also very well presented, in fact the whole house has a lovely heritage feel, and the kitchen and dining room really emphasize this. 
 
 
-  This stunning property also has a charming separate casita, used as guest quarters at the moment. There is also a rear entrance (large enough for cars) leading to a wonderful very large landscaped garden, blessed with amazing flowers, rare and mature trees and various benches and lovely seating areas, giving it a secret garden feel! 
+  This stunning property also has a charming separate casita, used as guest quarters at the moment. There is also a rear entrance (large enough for cars) leading to a wonderful, very large landscaped garden, blessed with amazing flowers, rare and mature trees and various benches and lovely seating areas, giving it a secret garden feel! 
 
 
-  The private driveway can fit two or three cars comfortably. There is also a utility room used with washing machines and cleaning/gardening equipment. 
+  The private driveway can fit two or three cars comfortably. There is also a utility room with washing machines and storage for cleaning/gardening equipment. 
 
 
   This really is a special opportunity, which won't come around again anytime soon. The property has been painstakingly restored and decorated and needs absolutely no further investment. 
