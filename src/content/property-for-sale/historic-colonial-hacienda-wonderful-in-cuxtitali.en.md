@@ -1,6 +1,6 @@
 ---
 propertyName: Historic Colonial Hacienda, Wonderful in Cuxtitali!
-location: "Located on a quiet historic street in the heart of the historic centre... "
+location: "Located on a quiet street in the heart of the historic centre... "
 inBrief: >-
   A lovingly and painstakingly restored historic hacienda, stylishly designed
   and bursting with character features, set into beautiful mature extensive
