@@ -1,6 +1,6 @@
 ---
-propertyName: Los Alcanfores Superb Duplex in a Beautiful Setting!
-location: On a quiet lane on the edge of the Huitepec Nature Reserve...
+propertyName: Los Alcanfores Charming Duplex in a Beautiful Setting!
+location: On a beautiful and quiet lane on the edge of the Huitepec Nature Reserve...
 inBrief: A charming duplex villa in a gated estate, surrounded by trees and
   nature... available monthly or annually, this is your wonderfully tranquil
   home from home in San Cristóbal!
